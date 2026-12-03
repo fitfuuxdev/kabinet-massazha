@@ -1,1 +1,4 @@
 .office-verify/
+.multitool/
+Thumbs.db
+.DS_Store
